@@ -40,11 +40,7 @@ const achievements = [
     description: "IntelliBill Extractor was selected among the top 200 projects in TCS Zeta Innovate.",
     year: ""
   },
-  {
-    title: "1st Place - AI Hackathon",
-    description: "Developed an AI-powered accessibility tool for the visually impaired.",
-    year: "2024"
-  },
+  
   {
     title: "2nd Place – IEEE INNOVA 2024",
     description: "Intelligent Systems Track competition at BLDC College of Engineering",
