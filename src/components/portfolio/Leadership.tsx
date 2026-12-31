@@ -1,3 +1,4 @@
+
 import { Users, Award, Megaphone, Camera, Trophy, Star, Sparkles, ArrowRight } from "lucide-react";
 
 const leadershipRoles = [
@@ -32,6 +33,7 @@ const leadershipRoles = [
     ]
   }
 ];
+
 const achievements = [
   {
     title: "Top 200 Projects — TCS Zeta Innovate",
@@ -57,16 +59,6 @@ const achievements = [
     title: "2nd Best ML Project",
     description: "Smart Traffic Sign Detection System at INCOFT 2024",
     year: "2024"
-  },
-  {
-    title: "Top 50 Global Ranking",
-    description: "LeetCode Weekly Challenge 2023",
-    year: "2023"
-  },
-  {
-    title: "Innovation Award",
-    description: "Recognized for 'Smart Campus' IoT Project (2022)",
-    year: "2022"
   }
 ];
 
